@@ -395,6 +395,22 @@ internal class Program
 
         //Console.WriteLine("Максимальный элемент: " + max);
 
+        //4
+        //int[] nums = { 1, 2, 3, 4, 5 };
+        //int ev = 0;
+        //int od = 0;
+
+        //foreach (int num in nums)
+        //{
+        //    if (num % 2 == 0)
+        //        ev++;
+        //    else
+        //        od++;
+        //}
+
+        //Console.WriteLine($"Чётных: {ev}, Нечётных: {od}");
+
+
 
 
 
