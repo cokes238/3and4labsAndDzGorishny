@@ -410,6 +410,19 @@ internal class Program
 
         //Console.WriteLine($"Чётных: {ev}, Нечётных: {od}");
 
+        //5
+        //int[] times = { 120, 95, 110, 105, 100 };
+        //int fast = times[0];
+
+        //foreach (int time in times)
+        //{
+        //    if (time < fast)
+        //    {
+        //        fast = time;
+        //    }
+        //}
+
+        //Console.WriteLine("Самое быстрое время: " + fast + " секунд");
 
 
 
